@@ -1,0 +1,4 @@
+﻿  PointsObject.cpp
+C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\PointsObject.cpp(94,46): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
+C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\PointsObject.cpp(108,46): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
+  p2.vcxproj -> C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\Debug\p2.exe

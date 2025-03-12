@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\PointsObject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\shader.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\controls.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\texture.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\objloader.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\vboindexer.cpp">
+      <Filter>common</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\PointsObject.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\shader.hpp">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\controls.hpp">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\texture.hpp">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\objloader.hpp">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\vboindexer.hpp">
+      <Filter>common</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\pointVertexShader.glsl" />
+    <None Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\pointFragmentShader.glsl" />
+    <None Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\pickingPointVertexShader.glsl" />
+    <None Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\pickingPointFragmentShader.glsl" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{0F91C0F9-893D-3DD1-AFF7-AA42E3995EC7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{14614917-3773-38BD-B954-340531FF3AE6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common">
+      <UniqueIdentifier>{FC98F567-2B9A-3307-BAD2-B4762B1E84FB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
