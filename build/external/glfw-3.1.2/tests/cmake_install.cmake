@@ -1,4 +1,4 @@
-# Install script for directory: C:/Users/jaidy/source/OpenGLProjects/cg_project_2/external/glfw-3.1.2/tests
+# Install script for directory: C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/external/glfw-3.1.2/tests
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)

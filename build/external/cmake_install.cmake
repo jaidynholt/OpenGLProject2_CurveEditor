@@ -1,4 +1,4 @@
-# Install script for directory: C:/Users/jaidy/source/OpenGLProjects/cg_project_2/external
+# Install script for directory: C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/external
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -34,7 +34,7 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
-  include("C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/external/glfw-3.1.2/cmake_install.cmake")
+  include("C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/external/glfw-3.1.2/cmake_install.cmake")
 
 endif()
 

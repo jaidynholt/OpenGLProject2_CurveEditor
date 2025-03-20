@@ -1,9 +1,9 @@
-cd C:/Users/jaidy/source/OpenGLProjects/cg_project_2/source/
+cd C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/source/
 set 
 
 if [%1]==[--debugger] (
 	SHIFT
 )
 
-"C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\MinSizeRel\p2.exe"  
+"C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\MinSizeRel\p2.exe"  
 pause

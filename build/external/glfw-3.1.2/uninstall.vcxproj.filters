@@ -1,17 +1,17 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <CustomBuild Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\CMakeFiles\9c82e05e11a123fe942af740373bbf5b\uninstall.rule">
+    <CustomBuild Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\CMakeFiles\f1826e9a176735da53fdd398d0c0ff0c\uninstall.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\CMakeLists.txt" />
+    <CustomBuild Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\CMakeFiles\uninstall" />
+    <None Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\CMakeFiles\uninstall" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="CMake Rules">
-      <UniqueIdentifier>{5A176F76-9451-3182-BDB7-D769FD4E95A6}</UniqueIdentifier>
+      <UniqueIdentifier>{0967D407-7436-3166-A5F0-3888A13A0366}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

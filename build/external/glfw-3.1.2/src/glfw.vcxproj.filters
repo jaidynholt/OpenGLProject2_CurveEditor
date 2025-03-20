@@ -1,78 +1,78 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\context.c">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\context.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\init.c">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\init.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\input.c">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\input.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\monitor.c">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\monitor.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\window.c">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\window.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\win32_init.c">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\win32_init.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\win32_monitor.c">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\win32_monitor.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\win32_time.c">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\win32_time.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\win32_tls.c">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\win32_tls.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\win32_window.c">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\win32_window.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\winmm_joystick.c">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\winmm_joystick.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\wgl_context.c">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\wgl_context.c">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\internal.h">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\internal.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src\glfw_config.h">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src\glfw_config.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\include\GLFW\glfw3.h">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\include\GLFW\glfw3.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\include\GLFW\glfw3native.h">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\include\GLFW\glfw3native.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\win32_platform.h">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\win32_platform.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\win32_tls.h">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\win32_tls.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\winmm_joystick.h">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\winmm_joystick.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\wgl_context.h">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\wgl_context.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\CMakeLists.txt" />
+    <CustomBuild Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Header Files">
-      <UniqueIdentifier>{0F91C0F9-893D-3DD1-AFF7-AA42E3995EC7}</UniqueIdentifier>
+      <UniqueIdentifier>{B3E857EC-033F-3923-9387-B369CFB3F966}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source Files">
-      <UniqueIdentifier>{14614917-3773-38BD-B954-340531FF3AE6}</UniqueIdentifier>
+      <UniqueIdentifier>{6898F216-C840-3158-8C20-40488F62521E}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

@@ -11,18 +11,17 @@
 // Function prototypes
 int initWindow(void);
 static void mouseCallback(GLFWwindow*, int, int, int);
+void key_callback(GLFWwindow*, int, int, int, int);
 int getPickedIndex();
 glm::vec3 getWorldPosition(const glm::mat4& viewMatrix,
                            const glm::mat4& projectionMatrix);
-
-
 
 const GLuint windowWidth = 1024, windowHeight = 768;
 GLFWwindow* window;
 
 // The point that is currently selected.
-int currSelected =-1;
-
+int currSelected = -1;
+int keyPressed = -1;
 
 int main() {
     // ATTN: REFER TO https://learnopengl.com/Getting-started/Creating-a-window
@@ -34,12 +33,14 @@ int main() {
 
     // Display 8 points on the screen each of a different color and arranged uniformly on a circle.
     int numPoints = 8;
-    float radius = 1.0f;
+    float radius = 1.5f;
 
     std::vector<glm::vec3> pointsPositions;
     std::vector<glm::vec3> pointsColors;
 
     for (int i = 0; i < numPoints; i++) {
+        // rotate a point (radius,0,0) about the z axis by 360/numPoints
+        // to get circle of points evenly spaced of radius
         float angle = (360.0f / numPoints) * i;
         pointsPositions.push_back(
             glm::vec3(
@@ -52,19 +53,16 @@ int main() {
             )
         );
 
+        // generate random colors (project part A)
+        /*float r = ((float)(rand()) / (float)(RAND_MAX) * 0.6f) + 0.4f;
+        float g = ((float)(rand()) / (float)(RAND_MAX) * 0.6f) + 0.4f;
+        float b = ((float)(rand()) / (float)(RAND_MAX) * 0.6f) + 0.4f;
+        pointsColors.push_back(glm::vec3(r, g, b));*/
+
+        // all vertexes are green (project part B)
+        pointsColors.push_back(glm::vec3(0.0f, 1.0f, 0.0f));
     }
-    PointsObject pointsObj(
-        pointsPositions, 
-        {
-            {1.0f, 0.0f, 0.0f},
-            {1.0f, 1.0f, 0.0f},
-            {0.0f, 1.0f, 0.0f},
-            {0.0f, 1.0f, 1.0f},
-            {0.0f, 0.0f, 1.0f},
-            {1.0f, 0.0f, 1.0f},
-            {0.7f, 0.7f, 0.7f},
-            {0.3f, 0.3f, 0.3f},
-        });
+    PointsObject pointsObj(pointsPositions, pointsColors);
     
     
     double lastTime = glfwGetTime();
@@ -79,11 +77,11 @@ int main() {
             nbFrames = 0;
             lastTime += 1.0;
         }
-        
+
         
         glm::mat4 viewMatrix = glm::mat4(1.0f); // Identity matrix
 
-        
+        // handle moving original control points with mouse
         if(currSelected >= 0){
             // Dragging
             glm::vec3 worldPos = getWorldPosition(viewMatrix, projectionMatrix);
@@ -94,13 +92,23 @@ int main() {
             glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
             pointsObj.drawPicking(viewMatrix, projectionMatrix);
             currSelected = getPickedIndex();
-            
-            std::cout << "Picked id: " << currSelected << std::endl;
-                        
+           
+            //std::cout << "Picked id: " << currSelected << std::endl;       
         }
         if(!glfwGetMouseButton(window, GLFW_MOUSE_BUTTON_LEFT) && currSelected != -1){
             pointsObj.resetColors();    // reset colors back to original (unhighlight)
             currSelected = -1;  // reset currSelected to none
+        }
+
+        // handle key press for subdivision
+        if (keyPressed == 1) {
+            keyPressed = -1;    // reset
+            pointsObj.incrementSubdivisionLevel();    // subdivide
+        }
+        // handle key press for subdivision
+        else if (keyPressed == 2) {
+            keyPressed = -1;    // reset
+            pointsObj.showBezierCurves();    // show/hide bezier curves
         }
         
         
@@ -151,9 +159,10 @@ int initWindow() {
     }
     
     // Set up inputs
-    glfwSetInputMode(window, GLFW_STICKY_KEYS, GL_FALSE);
+    glfwSetInputMode(window, GLFW_STICKY_KEYS, GL_TRUE);
     glfwSetCursorPos(window, windowWidth / 2, windowHeight / 2);
     glfwSetMouseButtonCallback(window, mouseCallback);
+    glfwSetKeyCallback(window, key_callback);
     
     // Dark blue background
     glClearColor(0.0f, 0.0f, 0.4f, 0.0f);
@@ -175,7 +184,20 @@ static void mouseCallback(GLFWwindow* window, int button, int action, int mods) 
     }
 }
 
+static void key_callback(GLFWwindow* window, int key, int scancode, int action, int mods)
+{
+    if (key == GLFW_KEY_1 && action == GLFW_PRESS) {
+        std::cout << "1 key pressed" << std::endl;
+        keyPressed = 1;
+    }
+    else if (key == GLFW_KEY_2 && action == GLFW_PRESS) {
+        std::cout << "2 key pressed" << std::endl;
+        keyPressed = 2;
+    }
+}
+
 int getPickedIndex(){
+    // OpenGL tutorial: https://www.opengl-tutorial.org/miscellaneous/clicking-on-objects/picking-with-an-opengl-hack/
     glFlush();  // send pending draw commands to GPU immediately - SLOW
     glFinish(); // wait for draw commands to finish - SLOW
     glPixelStorei(GL_UNPACK_ALIGNMENT, 1);  //configure how glReadPixels will behave with respect to memory alignment

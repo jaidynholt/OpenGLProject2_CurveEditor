@@ -1,4 +1,4 @@
-﻿  Building Custom Rule C:/Users/jaidy/source/OpenGLProjects/cg_project_2/external/glfw-3.1.2/src/CMakeLists.txt
+﻿  Building Custom Rule C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/external/glfw-3.1.2/src/CMakeLists.txt
   context.c
   init.c
   input.c
@@ -11,4 +11,4 @@
   win32_window.c
   winmm_joystick.c
   wgl_context.c
-  glfw.vcxproj -> C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src\Debug\glfw3.lib
+  glfw.vcxproj -> C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src\Debug\glfw3.lib

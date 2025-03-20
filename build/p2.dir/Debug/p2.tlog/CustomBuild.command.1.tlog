@@ -1,6 +1,6 @@
-^C:\USERS\JAIDY\SOURCE\OPENGLPROJECTS\CG_PROJECT_2\CMAKELISTS.TXT
+^C:\USERS\JAIDY\SOURCE\OPENGLPROJECTS\OPENGLPROJECT2_CURVEEDITOR\CMAKELISTS.TXT
 setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/jaidy/source/OpenGLProjects/cg_project_2 -BC:/Users/jaidy/source/OpenGLProjects/cg_project_2/build --check-stamp-file C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor -BC:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build --check-stamp-file C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone

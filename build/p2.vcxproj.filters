@@ -1,66 +1,78 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\main.cpp">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\source\main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\PointsObject.cpp">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\source\PointsObject.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\shader.cpp">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\common\shader.cpp">
       <Filter>common</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\controls.cpp">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\common\controls.cpp">
       <Filter>common</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\texture.cpp">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\common\texture.cpp">
       <Filter>common</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\objloader.cpp">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\common\objloader.cpp">
       <Filter>common</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\vboindexer.cpp">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\common\vboindexer.cpp">
       <Filter>common</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\PointsObject.hpp">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\source\PointsObject.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\shader.hpp">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\common\shader.hpp">
       <Filter>common</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\controls.hpp">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\common\controls.hpp">
       <Filter>common</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\texture.hpp">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\common\texture.hpp">
       <Filter>common</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\objloader.hpp">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\common\objloader.hpp">
       <Filter>common</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\common\vboindexer.hpp">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\common\vboindexer.hpp">
       <Filter>common</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\CMakeLists.txt" />
+    <CustomBuild Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\pointVertexShader.glsl" />
-    <None Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\pointFragmentShader.glsl" />
-    <None Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\pickingPointVertexShader.glsl" />
-    <None Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\source\pickingPointFragmentShader.glsl" />
+    <None Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\source\pointVertexShader.glsl" />
+    <None Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\source\pointFragmentShader.glsl" />
+    <None Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\source\pickingPointVertexShader.glsl" />
+    <None Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\source\pickingPointFragmentShader.glsl" />
+    <None Include="..\source\oneColorFragmentShader.glsl">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\source\oneColorVertexShader.glsl">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\source\lineFragmentShader.glsl">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\source\lineVertexShader.glsl">
+      <Filter>Source Files</Filter>
+    </None>
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Header Files">
-      <UniqueIdentifier>{0F91C0F9-893D-3DD1-AFF7-AA42E3995EC7}</UniqueIdentifier>
+      <UniqueIdentifier>{B3E857EC-033F-3923-9387-B369CFB3F966}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source Files">
-      <UniqueIdentifier>{14614917-3773-38BD-B954-340531FF3AE6}</UniqueIdentifier>
+      <UniqueIdentifier>{6898F216-C840-3158-8C20-40488F62521E}</UniqueIdentifier>
     </Filter>
     <Filter Include="common">
-      <UniqueIdentifier>{FC98F567-2B9A-3307-BAD2-B4762B1E84FB}</UniqueIdentifier>
+      <UniqueIdentifier>{686A0A43-1641-36C7-922A-E7A47E389777}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

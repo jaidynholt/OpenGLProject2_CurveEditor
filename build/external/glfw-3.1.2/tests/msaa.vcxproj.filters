@@ -1,27 +1,27 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\tests\msaa.c">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\tests\msaa.c">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\deps\getopt.c">
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\deps\getopt.c">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\deps\getopt.h">
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\deps\getopt.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\tests\CMakeLists.txt" />
+    <CustomBuild Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\tests\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Header Files">
-      <UniqueIdentifier>{0F91C0F9-893D-3DD1-AFF7-AA42E3995EC7}</UniqueIdentifier>
+      <UniqueIdentifier>{B3E857EC-033F-3923-9387-B369CFB3F966}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source Files">
-      <UniqueIdentifier>{14614917-3773-38BD-B954-340531FF3AE6}</UniqueIdentifier>
+      <UniqueIdentifier>{6898F216-C840-3158-8C20-40488F62521E}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

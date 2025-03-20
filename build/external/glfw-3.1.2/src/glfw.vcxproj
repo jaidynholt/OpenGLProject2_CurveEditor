@@ -22,7 +22,7 @@
     </ProjectConfiguration>
   </ItemGroup>
   <PropertyGroup Label="Globals">
-    <ProjectGuid>{385EF2B0-AE69-302D-AC5C-C619AEBC75BE}</ProjectGuid>
+    <ProjectGuid>{792C5DD1-BBD7-3DD6-96EC-0129D82A9F93}</ProjectGuid>
     <Keyword>Win32Proj</Keyword>
     <WindowsTargetPlatformVersion>10.0.22000.0</WindowsTargetPlatformVersion>
     <Platform>x64</Platform>
@@ -59,26 +59,26 @@
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup>
     <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src\Debug\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src\Debug\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">glfw.dir\Debug\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">glfw3</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src\Release\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src\Release\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">glfw.dir\Release\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">glfw3</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src\MinSizeRel\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src\MinSizeRel\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">glfw.dir\MinSizeRel\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">glfw3</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
-    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src\RelWithDebInfo\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src\RelWithDebInfo\</OutDir>
     <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">glfw.dir\RelWithDebInfo\</IntDir>
     <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">glfw3</TargetName>
     <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
@@ -97,10 +97,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;TW_STATIC;TW_NO_LIB_PRAGMA;TW_NO_DIRECT3D;GLEW_STATIC;_CRT_SECURE_NO_WARNINGS;_GLFW_USE_CONFIG_H;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -113,7 +113,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <ExceptionHandling>
       </ExceptionHandling>
@@ -132,10 +132,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TW_STATIC;TW_NO_LIB_PRAGMA;TW_NO_DIRECT3D;GLEW_STATIC;_CRT_SECURE_NO_WARNINGS;_GLFW_USE_CONFIG_H;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -148,7 +148,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <ExceptionHandling>
       </ExceptionHandling>
@@ -167,10 +167,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TW_STATIC;TW_NO_LIB_PRAGMA;TW_NO_DIRECT3D;GLEW_STATIC;_CRT_SECURE_NO_WARNINGS;_GLFW_USE_CONFIG_H;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -183,7 +183,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
       <ExceptionHandling>
@@ -201,10 +201,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TW_STATIC;TW_NO_LIB_PRAGMA;TW_NO_DIRECT3D;GLEW_STATIC;_CRT_SECURE_NO_WARNINGS;_GLFW_USE_CONFIG_H;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src;C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -216,11 +216,11 @@
     </Lib>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\CMakeLists.txt">
+    <CustomBuild Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\CMakeLists.txt">
       <UseUtf8Encoding>Always</UseUtf8Encoding>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/jaidy/source/OpenGLProjects/cg_project_2/external/glfw-3.1.2/src/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/external/glfw-3.1.2/src/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/jaidy/source/OpenGLProjects/cg_project_2 -BC:/Users/jaidy/source/OpenGLProjects/cg_project_2/build --check-stamp-file C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/external/glfw-3.1.2/src/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor -BC:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build --check-stamp-file C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/external/glfw-3.1.2/src/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -229,11 +229,11 @@ exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
       <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src\CMakeFiles\generate.stamp</Outputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/jaidy/source/OpenGLProjects/cg_project_2/external/glfw-3.1.2/src/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/external/glfw-3.1.2/src/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/jaidy/source/OpenGLProjects/cg_project_2 -BC:/Users/jaidy/source/OpenGLProjects/cg_project_2/build --check-stamp-file C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/external/glfw-3.1.2/src/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor -BC:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build --check-stamp-file C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/external/glfw-3.1.2/src/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -242,11 +242,11 @@ exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
       <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src\CMakeFiles\generate.stamp</Outputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/jaidy/source/OpenGLProjects/cg_project_2/external/glfw-3.1.2/src/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/external/glfw-3.1.2/src/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/jaidy/source/OpenGLProjects/cg_project_2 -BC:/Users/jaidy/source/OpenGLProjects/cg_project_2/build --check-stamp-file C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/external/glfw-3.1.2/src/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor -BC:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build --check-stamp-file C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/external/glfw-3.1.2/src/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -255,11 +255,11 @@ exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
       <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src\CMakeFiles\generate.stamp</Outputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/jaidy/source/OpenGLProjects/cg_project_2/external/glfw-3.1.2/src/CMakeLists.txt</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/external/glfw-3.1.2/src/CMakeLists.txt</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/jaidy/source/OpenGLProjects/cg_project_2 -BC:/Users/jaidy/source/OpenGLProjects/cg_project_2/build --check-stamp-file C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/external/glfw-3.1.2/src/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor -BC:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build --check-stamp-file C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/external/glfw-3.1.2/src/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -268,35 +268,35 @@ exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
       <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src\CMakeFiles\generate.stamp</Outputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src\CMakeFiles\generate.stamp</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\context.c" />
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\init.c" />
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\input.c" />
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\monitor.c" />
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\window.c" />
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\win32_init.c" />
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\win32_monitor.c" />
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\win32_time.c" />
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\win32_tls.c" />
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\win32_window.c" />
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\winmm_joystick.c" />
-    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\wgl_context.c" />
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\internal.h" />
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\external\glfw-3.1.2\src\glfw_config.h" />
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\include\GLFW\glfw3.h" />
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\include\GLFW\glfw3native.h" />
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\win32_platform.h" />
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\win32_tls.h" />
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\winmm_joystick.h" />
-    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\external\glfw-3.1.2\src\wgl_context.h" />
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\context.c" />
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\init.c" />
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\input.c" />
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\monitor.c" />
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\window.c" />
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\win32_init.c" />
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\win32_monitor.c" />
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\win32_time.c" />
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\win32_tls.c" />
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\win32_window.c" />
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\winmm_joystick.c" />
+    <ClCompile Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\wgl_context.c" />
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\internal.h" />
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src\glfw_config.h" />
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\include\GLFW\glfw3.h" />
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\include\GLFW\glfw3native.h" />
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\win32_platform.h" />
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\win32_tls.h" />
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\winmm_joystick.h" />
+    <ClInclude Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\external\glfw-3.1.2\src\wgl_context.h" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\cg_project_2\build\ZERO_CHECK.vcxproj">
-      <Project>{80E99E8F-BE10-3AAF-A921-29B0337B9761}</Project>
+    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\ZERO_CHECK.vcxproj">
+      <Project>{85A0BEC0-7D32-3ABF-9DCB-89B5E6A2BEB5}</Project>
       <Name>ZERO_CHECK</Name>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>

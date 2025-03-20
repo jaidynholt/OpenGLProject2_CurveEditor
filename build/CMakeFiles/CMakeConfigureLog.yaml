@@ -24,9 +24,9 @@ events:
       The output was:
       0
       MSBuild version 17.6.3+07e294721 for .NET Framework
-      Build started 3/6/2025 11:32:37 AM.
+      Build started 3/12/2025 6:08:33 PM.
       
-      Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\3.29.0\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
+      Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\3.29.0\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
       PrepareForBuild:
         Creating directory "Debug\\".
         Creating directory "Debug\\CompilerIdC.tlog\\".
@@ -37,7 +37,7 @@ events:
         CMakeCCompilerId.c
       Link:
         C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
-        CompilerIdC.vcxproj -> C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\3.29.0\\CompilerIdC\\CompilerIdC.exe
+        CompilerIdC.vcxproj -> C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\3.29.0\\CompilerIdC\\CompilerIdC.exe
       PostBuildEvent:
         for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
         :VCEnd
@@ -45,13 +45,13 @@ events:
       FinalizeBuildStatus:
         Deleting file "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
         Touching "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
-      Done Building Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\3.29.0\\CompilerIdC\\CompilerIdC.vcxproj" (default targets).
+      Done Building Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\3.29.0\\CompilerIdC\\CompilerIdC.vcxproj" (default targets).
       
       Build succeeded.
           0 Warning(s)
           0 Error(s)
       
-      Time Elapsed 00:00:01.18
+      Time Elapsed 00:00:01.03
       
       
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
@@ -59,7 +59,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
       
       The C compiler identification is MSVC, found in:
-        C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/3.29.0/CompilerIdC/CompilerIdC.exe
+        C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/3.29.0/CompilerIdC/CompilerIdC.exe
       
   -
     kind: "message-v1"
@@ -77,9 +77,9 @@ events:
       The output was:
       0
       MSBuild version 17.6.3+07e294721 for .NET Framework
-      Build started 3/6/2025 11:32:38 AM.
+      Build started 3/12/2025 6:08:35 PM.
       
-      Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\3.29.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
+      Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\3.29.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
       PrepareForBuild:
         Creating directory "Debug\\".
         Creating directory "Debug\\CompilerIdCXX.tlog\\".
@@ -90,7 +90,7 @@ events:
         CMakeCXXCompilerId.cpp
       Link:
         C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
-        CompilerIdCXX.vcxproj -> C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\3.29.0\\CompilerIdCXX\\CompilerIdCXX.exe
+        CompilerIdCXX.vcxproj -> C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\3.29.0\\CompilerIdCXX\\CompilerIdCXX.exe
       PostBuildEvent:
         for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
         :VCEnd
@@ -98,13 +98,13 @@ events:
       FinalizeBuildStatus:
         Deleting file "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
         Touching "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
-      Done Building Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\3.29.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (default targets).
+      Done Building Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\3.29.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (default targets).
       
       Build succeeded.
           0 Warning(s)
           0 Error(s)
       
-      Time Elapsed 00:00:00.64
+      Time Elapsed 00:00:00.71
       
       
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
@@ -112,7 +112,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
       
       The CXX compiler identification is MSVC, found in:
-        C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/3.29.0/CompilerIdCXX/CompilerIdCXX.exe
+        C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/3.29.0/CompilerIdCXX/CompilerIdCXX.exe
       
   -
     kind: "try_compile-v1"
@@ -123,46 +123,46 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-i4q7kx"
-      binary: "C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-i4q7kx"
+      source: "C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-3hyoix"
+      binary: "C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-3hyoix"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
     buildResult:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-i4q7kx'
+        Change Dir: 'C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-3hyoix'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_244a2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_0fc3e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.6.3+07e294721 for .NET Framework
-        Build started 3/6/2025 11:32:39 AM.
+        Build started 3/12/2025 6:08:36 PM.
         
-        Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i4q7kx\\cmTC_244a2.vcxproj" on node 1 (default targets).
+        Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3hyoix\\cmTC_0fc3e.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_244a2.dir\\Debug\\".
-          Creating directory "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i4q7kx\\Debug\\".
-          Creating directory "cmTC_244a2.dir\\Debug\\cmTC_244a2.tlog\\".
+          Creating directory "cmTC_0fc3e.dir\\Debug\\".
+          Creating directory "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3hyoix\\Debug\\".
+          Creating directory "cmTC_0fc3e.dir\\Debug\\cmTC_0fc3e.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_244a2.dir\\Debug\\cmTC_244a2.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Creating "cmTC_0fc3e.dir\\Debug\\cmTC_0fc3e.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_244a2.dir\\Debug\\\\" /Fd"cmTC_244a2.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.29\\Modules\\CMakeCCompilerABI.c"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_0fc3e.dir\\Debug\\\\" /Fd"cmTC_0fc3e.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.29\\Modules\\CMakeCCompilerABI.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.36.32532 for x64
-          Copyright (C) Microsoft Corporation.  All rights reserved.
           CMakeCCompilerABI.c
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_244a2.dir\\Debug\\\\" /Fd"cmTC_244a2.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.29\\Modules\\CMakeCCompilerABI.c"
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_0fc3e.dir\\Debug\\\\" /Fd"cmTC_0fc3e.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.29\\Modules\\CMakeCCompilerABI.c"
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i4q7kx\\Debug\\cmTC_244a2.exe" /INCREMENTAL /ILK:"cmTC_244a2.dir\\Debug\\cmTC_244a2.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-i4q7kx/Debug/cmTC_244a2.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-i4q7kx/Debug/cmTC_244a2.lib" /MACHINE:X64  /machine:x64 cmTC_244a2.dir\\Debug\\CMakeCCompilerABI.obj
-          cmTC_244a2.vcxproj -> C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i4q7kx\\Debug\\cmTC_244a2.exe
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3hyoix\\Debug\\cmTC_0fc3e.exe" /INCREMENTAL /ILK:"cmTC_0fc3e.dir\\Debug\\cmTC_0fc3e.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-3hyoix/Debug/cmTC_0fc3e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-3hyoix/Debug/cmTC_0fc3e.lib" /MACHINE:X64  /machine:x64 cmTC_0fc3e.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_0fc3e.vcxproj -> C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3hyoix\\Debug\\cmTC_0fc3e.exe
         FinalizeBuildStatus:
-          Deleting file "cmTC_244a2.dir\\Debug\\cmTC_244a2.tlog\\unsuccessfulbuild".
-          Touching "cmTC_244a2.dir\\Debug\\cmTC_244a2.tlog\\cmTC_244a2.lastbuildstate".
-        Done Building Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i4q7kx\\cmTC_244a2.vcxproj" (default targets).
+          Deleting file "cmTC_0fc3e.dir\\Debug\\cmTC_0fc3e.tlog\\unsuccessfulbuild".
+          Touching "cmTC_0fc3e.dir\\Debug\\cmTC_0fc3e.tlog\\cmTC_0fc3e.lastbuildstate".
+        Done Building Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3hyoix\\cmTC_0fc3e.vcxproj" (default targets).
         
         Build succeeded.
             0 Warning(s)
             0 Error(s)
         
-        Time Elapsed 00:00:00.64
+        Time Elapsed 00:00:00.71
         
       exitCode: 0
   -
@@ -202,46 +202,46 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-0vczz4"
-      binary: "C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-0vczz4"
+      source: "C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-67ptnq"
+      binary: "C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-67ptnq"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
     buildResult:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-0vczz4'
+        Change Dir: 'C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-67ptnq'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_bc343.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_65104.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.6.3+07e294721 for .NET Framework
-        Build started 3/6/2025 11:32:41 AM.
+        Build started 3/12/2025 6:08:38 PM.
         
-        Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0vczz4\\cmTC_bc343.vcxproj" on node 1 (default targets).
+        Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-67ptnq\\cmTC_65104.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_bc343.dir\\Debug\\".
-          Creating directory "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0vczz4\\Debug\\".
-          Creating directory "cmTC_bc343.dir\\Debug\\cmTC_bc343.tlog\\".
+          Creating directory "cmTC_65104.dir\\Debug\\".
+          Creating directory "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-67ptnq\\Debug\\".
+          Creating directory "cmTC_65104.dir\\Debug\\cmTC_65104.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_bc343.dir\\Debug\\cmTC_bc343.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Creating "cmTC_65104.dir\\Debug\\cmTC_65104.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_bc343.dir\\Debug\\\\" /Fd"cmTC_bc343.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.29\\Modules\\CMakeCXXCompilerABI.cpp"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_65104.dir\\Debug\\\\" /Fd"cmTC_65104.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.29\\Modules\\CMakeCXXCompilerABI.cpp"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.36.32532 for x64
-          Copyright (C) Microsoft Corporation.  All rights reserved.
           CMakeCXXCompilerABI.cpp
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_bc343.dir\\Debug\\\\" /Fd"cmTC_bc343.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.29\\Modules\\CMakeCXXCompilerABI.cpp"
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_65104.dir\\Debug\\\\" /Fd"cmTC_65104.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-3.29\\Modules\\CMakeCXXCompilerABI.cpp"
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0vczz4\\Debug\\cmTC_bc343.exe" /INCREMENTAL /ILK:"cmTC_bc343.dir\\Debug\\cmTC_bc343.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-0vczz4/Debug/cmTC_bc343.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-0vczz4/Debug/cmTC_bc343.lib" /MACHINE:X64  /machine:x64 cmTC_bc343.dir\\Debug\\CMakeCXXCompilerABI.obj
-          cmTC_bc343.vcxproj -> C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0vczz4\\Debug\\cmTC_bc343.exe
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-67ptnq\\Debug\\cmTC_65104.exe" /INCREMENTAL /ILK:"cmTC_65104.dir\\Debug\\cmTC_65104.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-67ptnq/Debug/cmTC_65104.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-67ptnq/Debug/cmTC_65104.lib" /MACHINE:X64  /machine:x64 cmTC_65104.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_65104.vcxproj -> C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-67ptnq\\Debug\\cmTC_65104.exe
         FinalizeBuildStatus:
-          Deleting file "cmTC_bc343.dir\\Debug\\cmTC_bc343.tlog\\unsuccessfulbuild".
-          Touching "cmTC_bc343.dir\\Debug\\cmTC_bc343.tlog\\cmTC_bc343.lastbuildstate".
-        Done Building Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0vczz4\\cmTC_bc343.vcxproj" (default targets).
+          Deleting file "cmTC_65104.dir\\Debug\\cmTC_65104.tlog\\unsuccessfulbuild".
+          Touching "cmTC_65104.dir\\Debug\\cmTC_65104.tlog\\cmTC_65104.lastbuildstate".
+        Done Building Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-67ptnq\\cmTC_65104.vcxproj" (default targets).
         
         Build succeeded.
             0 Warning(s)
             0 Error(s)
         
-        Time Elapsed 00:00:00.65
+        Time Elapsed 00:00:00.71
         
       exitCode: 0
   -
@@ -283,47 +283,47 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-kketkt"
-      binary: "C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-kketkt"
+      source: "C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-05kvor"
+      binary: "C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-05kvor"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
-      CMAKE_MODULE_PATH: "C:/Users/jaidy/source/OpenGLProjects/cg_project_2/external/glfw-3.1.2/CMake/modules"
+      CMAKE_MODULE_PATH: "C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/external/glfw-3.1.2/CMake/modules"
     buildResult:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-kketkt'
+        Change Dir: 'C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-05kvor'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_417bc.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_2414f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.6.3+07e294721 for .NET Framework
-        Build started 3/6/2025 11:32:42 AM.
+        Build started 3/12/2025 6:08:39 PM.
         
-        Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kketkt\\cmTC_417bc.vcxproj" on node 1 (default targets).
+        Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-05kvor\\cmTC_2414f.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_417bc.dir\\Debug\\".
-          Creating directory "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kketkt\\Debug\\".
-          Creating directory "cmTC_417bc.dir\\Debug\\cmTC_417bc.tlog\\".
+          Creating directory "cmTC_2414f.dir\\Debug\\".
+          Creating directory "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-05kvor\\Debug\\".
+          Creating directory "cmTC_2414f.dir\\Debug\\cmTC_2414f.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_417bc.dir\\Debug\\cmTC_417bc.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Creating "cmTC_2414f.dir\\Debug\\cmTC_2414f.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_417bc.dir\\Debug\\\\" /Fd"cmTC_417bc.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kketkt\\src.c"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_2414f.dir\\Debug\\\\" /Fd"cmTC_2414f.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-05kvor\\src.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.36.32532 for x64
           src.c
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_417bc.dir\\Debug\\\\" /Fd"cmTC_417bc.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kketkt\\src.c"
-        C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kketkt\\src.c(1,10): fatal  error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kketkt\\cmTC_417bc.vcxproj]
-        Done Building Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kketkt\\cmTC_417bc.vcxproj" (default targets) -- FAILED.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_2414f.dir\\Debug\\\\" /Fd"cmTC_2414f.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-05kvor\\src.c"
+        C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-05kvor\\src.c(1,10): fatal  error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-05kvor\\cmTC_2414f.vcxproj]
+        Done Building Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-05kvor\\cmTC_2414f.vcxproj" (default targets) -- FAILED.
         
         Build FAILED.
         
-        "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kketkt\\cmTC_417bc.vcxproj" (default target) (1) ->
+        "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-05kvor\\cmTC_2414f.vcxproj" (default target) (1) ->
         (ClCompile target) -> 
-          C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kketkt\\src.c(1,10): fatal  error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kketkt\\cmTC_417bc.vcxproj]
+          C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-05kvor\\src.c(1,10): fatal  error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-05kvor\\cmTC_2414f.vcxproj]
         
             0 Warning(s)
             1 Error(s)
         
-        Time Elapsed 00:00:00.46
+        Time Elapsed 00:00:00.50
         
       exitCode: 1
   -
@@ -336,49 +336,49 @@ events:
     checks:
       - "Looking for pthread_create in pthreads"
     directories:
-      source: "C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-ere2js"
-      binary: "C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-ere2js"
+      source: "C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-egx07r"
+      binary: "C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-egx07r"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
-      CMAKE_MODULE_PATH: "C:/Users/jaidy/source/OpenGLProjects/cg_project_2/external/glfw-3.1.2/CMake/modules"
+      CMAKE_MODULE_PATH: "C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/external/glfw-3.1.2/CMake/modules"
     buildResult:
       variable: "CMAKE_HAVE_PTHREADS_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-ere2js'
+        Change Dir: 'C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-egx07r'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_6b3a1.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_562e7.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.6.3+07e294721 for .NET Framework
-        Build started 3/6/2025 11:32:42 AM.
+        Build started 3/12/2025 6:08:40 PM.
         
-        Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ere2js\\cmTC_6b3a1.vcxproj" on node 1 (default targets).
+        Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egx07r\\cmTC_562e7.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_6b3a1.dir\\Debug\\".
-          Creating directory "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ere2js\\Debug\\".
-          Creating directory "cmTC_6b3a1.dir\\Debug\\cmTC_6b3a1.tlog\\".
+          Creating directory "cmTC_562e7.dir\\Debug\\".
+          Creating directory "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egx07r\\Debug\\".
+          Creating directory "cmTC_562e7.dir\\Debug\\cmTC_562e7.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_6b3a1.dir\\Debug\\cmTC_6b3a1.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Creating "cmTC_562e7.dir\\Debug\\cmTC_562e7.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_6b3a1.dir\\Debug\\\\" /Fd"cmTC_6b3a1.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ere2js\\CheckFunctionExists.c"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_562e7.dir\\Debug\\\\" /Fd"cmTC_562e7.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egx07r\\CheckFunctionExists.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.36.32532 for x64
-          Copyright (C) Microsoft Corporation.  All rights reserved.
           CheckFunctionExists.c
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_6b3a1.dir\\Debug\\\\" /Fd"cmTC_6b3a1.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ere2js\\CheckFunctionExists.c"
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_562e7.dir\\Debug\\\\" /Fd"cmTC_562e7.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egx07r\\CheckFunctionExists.c"
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ere2js\\Debug\\cmTC_6b3a1.exe" /INCREMENTAL /ILK:"cmTC_6b3a1.dir\\Debug\\cmTC_6b3a1.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-ere2js/Debug/cmTC_6b3a1.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-ere2js/Debug/cmTC_6b3a1.lib" /MACHINE:X64  /machine:x64 cmTC_6b3a1.dir\\Debug\\CheckFunctionExists.obj
-        LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ere2js\\cmTC_6b3a1.vcxproj]
-        Done Building Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ere2js\\cmTC_6b3a1.vcxproj" (default targets) -- FAILED.
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egx07r\\Debug\\cmTC_562e7.exe" /INCREMENTAL /ILK:"cmTC_562e7.dir\\Debug\\cmTC_562e7.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-egx07r/Debug/cmTC_562e7.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-egx07r/Debug/cmTC_562e7.lib" /MACHINE:X64  /machine:x64 cmTC_562e7.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egx07r\\cmTC_562e7.vcxproj]
+        Done Building Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egx07r\\cmTC_562e7.vcxproj" (default targets) -- FAILED.
         
         Build FAILED.
         
-        "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ere2js\\cmTC_6b3a1.vcxproj" (default target) (1) ->
+        "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egx07r\\cmTC_562e7.vcxproj" (default target) (1) ->
         (Link target) -> 
-          LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ere2js\\cmTC_6b3a1.vcxproj]
+          LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egx07r\\cmTC_562e7.vcxproj]
         
             0 Warning(s)
             1 Error(s)
         
-        Time Elapsed 00:00:00.52
+        Time Elapsed 00:00:00.56
         
       exitCode: 1
   -
@@ -391,49 +391,49 @@ events:
     checks:
       - "Looking for pthread_create in pthread"
     directories:
-      source: "C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-pmliym"
-      binary: "C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-pmliym"
+      source: "C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-0l34f3"
+      binary: "C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-0l34f3"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
-      CMAKE_MODULE_PATH: "C:/Users/jaidy/source/OpenGLProjects/cg_project_2/external/glfw-3.1.2/CMake/modules"
+      CMAKE_MODULE_PATH: "C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/external/glfw-3.1.2/CMake/modules"
     buildResult:
       variable: "CMAKE_HAVE_PTHREAD_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-pmliym'
+        Change Dir: 'C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-0l34f3'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_26155.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f8da7.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.6.3+07e294721 for .NET Framework
-        Build started 3/6/2025 11:32:43 AM.
+        Build started 3/12/2025 6:08:40 PM.
         
-        Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pmliym\\cmTC_26155.vcxproj" on node 1 (default targets).
+        Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0l34f3\\cmTC_f8da7.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_26155.dir\\Debug\\".
-          Creating directory "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pmliym\\Debug\\".
-          Creating directory "cmTC_26155.dir\\Debug\\cmTC_26155.tlog\\".
+          Creating directory "cmTC_f8da7.dir\\Debug\\".
+          Creating directory "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0l34f3\\Debug\\".
+          Creating directory "cmTC_f8da7.dir\\Debug\\cmTC_f8da7.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_26155.dir\\Debug\\cmTC_26155.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Creating "cmTC_f8da7.dir\\Debug\\cmTC_f8da7.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_26155.dir\\Debug\\\\" /Fd"cmTC_26155.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pmliym\\CheckFunctionExists.c"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_f8da7.dir\\Debug\\\\" /Fd"cmTC_f8da7.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0l34f3\\CheckFunctionExists.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.36.32532 for x64
           CheckFunctionExists.c
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_26155.dir\\Debug\\\\" /Fd"cmTC_26155.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pmliym\\CheckFunctionExists.c"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_f8da7.dir\\Debug\\\\" /Fd"cmTC_f8da7.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0l34f3\\CheckFunctionExists.c"
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pmliym\\Debug\\cmTC_26155.exe" /INCREMENTAL /ILK:"cmTC_26155.dir\\Debug\\cmTC_26155.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-pmliym/Debug/cmTC_26155.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/jaidy/source/OpenGLProjects/cg_project_2/build/CMakeFiles/CMakeScratch/TryCompile-pmliym/Debug/cmTC_26155.lib" /MACHINE:X64  /machine:x64 cmTC_26155.dir\\Debug\\CheckFunctionExists.obj
-        LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pmliym\\cmTC_26155.vcxproj]
-        Done Building Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pmliym\\cmTC_26155.vcxproj" (default targets) -- FAILED.
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0l34f3\\Debug\\cmTC_f8da7.exe" /INCREMENTAL /ILK:"cmTC_f8da7.dir\\Debug\\cmTC_f8da7.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-0l34f3/Debug/cmTC_f8da7.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/CMakeScratch/TryCompile-0l34f3/Debug/cmTC_f8da7.lib" /MACHINE:X64  /machine:x64 cmTC_f8da7.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0l34f3\\cmTC_f8da7.vcxproj]
+        Done Building Project "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0l34f3\\cmTC_f8da7.vcxproj" (default targets) -- FAILED.
         
         Build FAILED.
         
-        "C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pmliym\\cmTC_26155.vcxproj" (default target) (1) ->
+        "C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0l34f3\\cmTC_f8da7.vcxproj" (default target) (1) ->
         (Link target) -> 
-          LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\Users\\jaidy\\source\\OpenGLProjects\\cg_project_2\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pmliym\\cmTC_26155.vcxproj]
+          LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\Users\\jaidy\\source\\OpenGLProjects\\OpenGLProject2_CurveEditor\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0l34f3\\cmTC_f8da7.vcxproj]
         
             0 Warning(s)
             1 Error(s)
         
-        Time Elapsed 00:00:00.51
+        Time Elapsed 00:00:00.60
         
       exitCode: 1
 ...
