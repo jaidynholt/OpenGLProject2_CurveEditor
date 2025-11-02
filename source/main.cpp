@@ -13,15 +13,19 @@ int initWindow(void);
 static void mouseCallback(GLFWwindow*, int, int, int);
 void key_callback(GLFWwindow*, int, int, int, int);
 int getPickedIndex();
+glm::vec3 getZPosition();
 glm::vec3 getWorldPosition(const glm::mat4& viewMatrix,
                            const glm::mat4& projectionMatrix);
 
-const GLuint windowWidth = 1024, windowHeight = 768;
+const GLuint windowWidth = 2048, windowHeight = 1536;
 GLFWwindow* window;
 
 // The point that is currently selected.
 int currSelected = -1;
 int keyPressed = -1;
+
+// save mouse position
+double lastxpos = 0.0;
 
 int main() {
     // ATTN: REFER TO https://learnopengl.com/Getting-started/Creating-a-window
@@ -29,7 +33,7 @@ int main() {
     
     if (initWindow() != 0) return -1;
 
-    glm::mat4 projectionMatrix = glm::ortho(-4.0f, 4.0f, -3.0f, 3.0f, 0.0f, 100.0f); // In world coordinates
+    glm::mat4 projectionMatrix = glm::ortho(-8.0f, 8.0f, -6.0f, 6.0f, -100.0f, 100.0f); // In world coordinates
 
     // Display 8 points on the screen each of a different color and arranged uniformly on a circle.
     int numPoints = 8;
@@ -82,7 +86,11 @@ int main() {
         glm::mat4 viewMatrix = glm::mat4(1.0f); // Identity matrix
 
         // handle moving original control points with mouse
-        if(currSelected >= 0){
+        if (currSelected >= 0 && keyPressed == 3) {
+            glm::vec3 zPos = getZPosition();
+            pointsObj.updatePoint(currSelected, zPos, true);
+        }
+        else if(currSelected >= 0){
             // Dragging
             glm::vec3 worldPos = getWorldPosition(viewMatrix, projectionMatrix);
             pointsObj.updatePoint(currSelected, worldPos);
@@ -93,7 +101,12 @@ int main() {
             pointsObj.drawPicking(viewMatrix, projectionMatrix);
             currSelected = getPickedIndex();
            
-            //std::cout << "Picked id: " << currSelected << std::endl;       
+            //std::cout << "Picked id: " << currSelected << std::endl;  
+            
+            // get mouse position, set last mouse position - for calculating delta
+            double xpos, ypos;
+            glfwGetCursorPos(window, &xpos, &ypos);
+            lastxpos = xpos;
         }
         if(!glfwGetMouseButton(window, GLFW_MOUSE_BUTTON_LEFT) && currSelected != -1){
             pointsObj.resetColors();    // reset colors back to original (unhighlight)
@@ -110,12 +123,22 @@ int main() {
             keyPressed = -1;    // reset
             pointsObj.showBezierCurves();    // show/hide bezier curves
         }
+        // handle key press for double view
+        else if (keyPressed == 4) {
+            keyPressed = -1;    // reset
+            pointsObj.toggleDoubleView();
+        }
+        // handle key press for yellow dot
+        else if (keyPressed == 5) {
+            keyPressed = -1;    // reset
+            pointsObj.toggleDot();
+        }
         
         
         glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
         
         // DRAWING the SCENE
-        
+
         pointsObj.draw(viewMatrix, projectionMatrix);
         
         
@@ -143,7 +166,7 @@ int initWindow() {
     glfwWindowHint(GLFW_OPENGL_PROFILE, GLFW_OPENGL_CORE_PROFILE);
     glfwWindowHint(GLFW_OPENGL_FORWARD_COMPAT, GL_TRUE); // FOR MAC
 
-    window = glfwCreateWindow(windowWidth, windowHeight, "Lastname,FirstName(ufid)", NULL, NULL);
+    window = glfwCreateWindow(windowWidth, windowHeight, "OpenGL Project: Curve Editor", NULL, NULL);
     if (window == NULL) {
         fprintf(stderr, "Failed to open GLFW window.\n");
         glfwTerminate();
@@ -157,12 +180,14 @@ int initWindow() {
         fprintf(stderr, "Failed to initialize GLEW\n");
         return -1;
     }
+    std::cout << "glew successful" << std::endl;
     
     // Set up inputs
     glfwSetInputMode(window, GLFW_STICKY_KEYS, GL_TRUE);
     glfwSetCursorPos(window, windowWidth / 2, windowHeight / 2);
     glfwSetMouseButtonCallback(window, mouseCallback);
     glfwSetKeyCallback(window, key_callback);
+    std::cout << "setup inputs successful" << std::endl;
     
     // Dark blue background
     glClearColor(0.0f, 0.0f, 0.4f, 0.0f);
@@ -193,6 +218,22 @@ static void key_callback(GLFWwindow* window, int key, int scancode, int action, 
     else if (key == GLFW_KEY_2 && action == GLFW_PRESS) {
         std::cout << "2 key pressed" << std::endl;
         keyPressed = 2;
+    }
+    else if (key == GLFW_KEY_4 && action == GLFW_PRESS) {
+        std::cout << "4 key pressed" << std::endl;
+        keyPressed = 4;
+    }
+    else if (key == GLFW_KEY_5 && action == GLFW_PRESS) {
+        std::cout << "5 key pressed" << std::endl;
+        keyPressed = 5;
+    }
+    else if (key == GLFW_KEY_LEFT_SHIFT && action == GLFW_PRESS) {
+        std::cout << "shift pressed" << std::endl;
+        keyPressed = 3;
+    }
+    else if (key == GLFW_KEY_LEFT_SHIFT && action == GLFW_RELEASE) {
+        std::cout << "shift released" << std::endl;
+        keyPressed = -1;
     }
 }
 
@@ -227,6 +268,21 @@ int getPickedIndex(){
 
     int pickedId = data[0] - 1;
     return pickedId;
+}
+glm::vec3 getZPosition()
+{
+    // get mouse position
+    double xpos, ypos;
+    glfwGetCursorPos(window, &xpos, &ypos);
+
+    // get mouse delta
+    double xdelta = xpos - lastxpos;
+    xdelta *= 0.01; // scale sensitivity
+
+    // update lastxpos
+    lastxpos = xpos;
+
+    return glm::vec3( 0.0f, 0.0f, (float)xdelta );
 }
 glm::vec3 getWorldPosition(const glm::mat4& viewMatrix,
                            const glm::mat4& projectionMatrix)
@@ -269,5 +325,5 @@ glm::vec3 getWorldPosition(const glm::mat4& viewMatrix,
         glm::vec4(viewport[0], viewport[1], viewport[2], viewport[3])   // convert viewport to vec4
     );
         
-    return worldPos;
+    return glm::vec3(worldPos.x, worldPos.y, 0.0f);
 }

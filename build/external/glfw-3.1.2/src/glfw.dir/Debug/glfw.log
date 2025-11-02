@@ -11,4 +11,5 @@
   win32_window.c
   winmm_joystick.c
   wgl_context.c
+  Generating Code...
   glfw.vcxproj -> C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src\Debug\glfw3.lib

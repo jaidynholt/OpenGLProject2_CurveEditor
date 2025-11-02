@@ -17,17 +17,8 @@
 //Build shared libraries
 BUILD_SHARED_LIBS:BOOL=OFF
 
-//Value Computed by CMake
-CG_Project_2_BINARY_DIR:STATIC=C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build
-
-//Value Computed by CMake
-CG_Project_2_IS_TOP_LEVEL:STATIC=ON
-
-//Value Computed by CMake
-CG_Project_2_SOURCE_DIR:STATIC=C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor
-
 //Path to a program.
-CMAKE_AR:FILEPATH=C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.36.32532/bin/Hostx64/x64/lib.exe
+CMAKE_AR:FILEPATH=C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.exe
 
 //Semicolon separated list of supported configuration types, only
 // supports Debug, Release, MinSizeRel, and RelWithDebInfo, anything
@@ -89,10 +80,10 @@ CMAKE_EXE_LINKER_FLAGS_RELWITHDEBINFO:STRING=/debug /INCREMENTAL
 CMAKE_FIND_PACKAGE_REDIRECTS_DIR:STATIC=C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/CMakeFiles/pkgRedirects
 
 //Install path prefix, prepended onto install directories.
-CMAKE_INSTALL_PREFIX:PATH=C:/Program Files (x86)/CG_Project_2
+CMAKE_INSTALL_PREFIX:PATH=C:/Program Files (x86)/CurveEditor
 
 //Path to a program.
-CMAKE_LINKER:FILEPATH=C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.36.32532/bin/Hostx64/x64/link.exe
+CMAKE_LINKER:FILEPATH=C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe
 
 //Flags used by the linker during the creation of modules during
 // all build types.
@@ -124,7 +115,7 @@ CMAKE_PROJECT_DESCRIPTION:STATIC=
 CMAKE_PROJECT_HOMEPAGE_URL:STATIC=
 
 //Value Computed by CMake
-CMAKE_PROJECT_NAME:STATIC=CG_Project_2
+CMAKE_PROJECT_NAME:STATIC=CurveEditor
 
 //RC compiler
 CMAKE_RC_COMPILER:FILEPATH=rc
@@ -197,6 +188,15 @@ CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO:STRING=
 // Studio IDE projects all commands are done without /nologo.
 CMAKE_VERBOSE_MAKEFILE:BOOL=OFF
 
+//Value Computed by CMake
+CurveEditor_BINARY_DIR:STATIC=C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build
+
+//Value Computed by CMake
+CurveEditor_IS_TOP_LEVEL:STATIC=ON
+
+//Value Computed by CMake
+CurveEditor_SOURCE_DIR:STATIC=C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor
+
 //Dependencies for the target
 GLEW_1130_LIB_DEPENDS:STATIC=general;opengl32;general;glu32;
 
@@ -207,10 +207,10 @@ GLFW_BINARY_DIR:STATIC=C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_Curve
 GLFW_BUILD_DOCS:BOOL=OFF
 
 //Build the GLFW example programs
-GLFW_BUILD_EXAMPLES:BOOL=ON
+GLFW_BUILD_EXAMPLES:BOOL=OFF
 
 //Build the GLFW test programs
-GLFW_BUILD_TESTS:BOOL=ON
+GLFW_BUILD_TESTS:BOOL=OFF
 
 //Include internals in documentation
 GLFW_DOCUMENT_INTERNALS:BOOL=OFF
@@ -242,9 +242,6 @@ OPENGL_gl_LIBRARY:STRING=opengl32
 
 //GLU library for win32
 OPENGL_glu_LIBRARY:STRING=glu32
-
-//Name of the computer/site where compile is being run
-USERFILE_REMOTE_MACHINE:STRING=JAIDYN_LAPTOP
 
 //Use MSVC runtime library DLL
 USE_MSVC_RUNTIME_LIBRARY_DLL:BOOL=ON
@@ -340,7 +337,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_MT
 CMAKE_MT-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=6
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=4
 //Platform information initialized
 CMAKE_PLATFORM_INFO_INITIALIZED:INTERNAL=1
 //noop for ranlib
@@ -394,6 +391,4 @@ FIND_PACKAGE_MESSAGE_DETAILS_Threads:INTERNAL=[TRUE][v()]
 OPENGL_gl_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: OPENGL_glu_LIBRARY
 OPENGL_glu_LIBRARY-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: USERFILE_REMOTE_MACHINE
-USERFILE_REMOTE_MACHINE-ADVANCED:INTERNAL=1
 

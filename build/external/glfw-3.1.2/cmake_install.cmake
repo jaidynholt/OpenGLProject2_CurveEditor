@@ -2,7 +2,7 @@
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "C:/Program Files (x86)/CG_Project_2")
+  set(CMAKE_INSTALL_PREFIX "C:/Program Files (x86)/CurveEditor")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -82,8 +82,6 @@ endif()
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
   include("C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/external/glfw-3.1.2/src/cmake_install.cmake")
-  include("C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/external/glfw-3.1.2/examples/cmake_install.cmake")
-  include("C:/Users/jaidy/source/OpenGLProjects/OpenGLProject2_CurveEditor/build/external/glfw-3.1.2/tests/cmake_install.cmake")
 
 endif()
 

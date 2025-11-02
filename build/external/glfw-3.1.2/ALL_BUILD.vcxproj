@@ -27,7 +27,7 @@
   <PropertyGroup Label="Globals">
     <ProjectGuid>{C88761CE-C757-33F8-A605-7E8776019BC6}</ProjectGuid>
     <Keyword>Win32Proj</Keyword>
-    <WindowsTargetPlatformVersion>10.0.22000.0</WindowsTargetPlatformVersion>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
     <Platform>x64</Platform>
     <ProjectName>ALL_BUILD</ProjectName>
     <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
@@ -173,101 +173,9 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\examples\boing.vcxproj">
-      <Project>{FBD65D17-4761-3743-9342-47CE266C5E79}</Project>
-      <Name>boing</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\clipboard.vcxproj">
-      <Project>{8A5E2134-0468-3922-A701-3587D1EAED8E}</Project>
-      <Name>clipboard</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\cursor.vcxproj">
-      <Project>{84673E77-7F8C-3BB7-993B-4B1FEE633ED7}</Project>
-      <Name>cursor</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\empty.vcxproj">
-      <Project>{4CEEBAE5-1413-321C-9538-F46A3483B6B0}</Project>
-      <Name>empty</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\events.vcxproj">
-      <Project>{5D76A5F2-828A-378F-8A9D-E5F5D9D6F830}</Project>
-      <Name>events</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\gamma.vcxproj">
-      <Project>{D857861E-132C-3399-99C1-0FDF456DFE1B}</Project>
-      <Name>gamma</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\examples\gears.vcxproj">
-      <Project>{C79BD213-44AB-3849-9C27-714117E71549}</Project>
-      <Name>gears</Name>
-    </ProjectReference>
     <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\src\glfw.vcxproj">
       <Project>{792C5DD1-BBD7-3DD6-96EC-0129D82A9F93}</Project>
       <Name>glfw</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\glfwinfo.vcxproj">
-      <Project>{B68526D3-0066-3007-B263-9BC35922FCCF}</Project>
-      <Name>glfwinfo</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\examples\heightmap.vcxproj">
-      <Project>{D47C4B80-8BCF-3997-A32F-AE224E7FBB25}</Project>
-      <Name>heightmap</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\iconify.vcxproj">
-      <Project>{C9EFB399-1158-3A50-A669-FDD6E77418DF}</Project>
-      <Name>iconify</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\joysticks.vcxproj">
-      <Project>{2E83CCA3-FD24-3388-86F9-C8FA5A6B4A20}</Project>
-      <Name>joysticks</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\monitors.vcxproj">
-      <Project>{D1F9AF36-715D-3667-A827-40BFF7E6F1E8}</Project>
-      <Name>monitors</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\msaa.vcxproj">
-      <Project>{B1486842-2DE6-37F9-90BB-B82DD9C98C38}</Project>
-      <Name>msaa</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\examples\particles.vcxproj">
-      <Project>{71C04FA0-AB40-376B-9162-CAADD7B64448}</Project>
-      <Name>particles</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\reopen.vcxproj">
-      <Project>{E76ED156-DBEE-3A1E-A683-91EC2D3761B9}</Project>
-      <Name>reopen</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\sharing.vcxproj">
-      <Project>{5B934065-11E0-3914-AAA3-92C5E47A79AF}</Project>
-      <Name>sharing</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\examples\simple.vcxproj">
-      <Project>{FDAD9C16-5F30-37D5-BFEE-78F3F9C37EAF}</Project>
-      <Name>simple</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\examples\splitview.vcxproj">
-      <Project>{29FA04B9-92A4-3449-8FF4-EA324E867C23}</Project>
-      <Name>splitview</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\tearing.vcxproj">
-      <Project>{44C16419-6D31-37B1-9E99-CD55604B26F0}</Project>
-      <Name>tearing</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\threads.vcxproj">
-      <Project>{A839F9B2-B014-35A2-AEA4-6A308C789089}</Project>
-      <Name>threads</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\title.vcxproj">
-      <Project>{815A9D35-52AD-3A7F-A9B6-814AF47C6A1B}</Project>
-      <Name>title</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\examples\wave.vcxproj">
-      <Project>{F27C13E7-2988-398C-8CE9-BBE3674E49DA}</Project>
-      <Name>wave</Name>
-    </ProjectReference>
-    <ProjectReference Include="C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\external\glfw-3.1.2\tests\windows.vcxproj">
-      <Project>{2B264789-A530-3128-A990-8B7274B742F4}</Project>
-      <Name>windows</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

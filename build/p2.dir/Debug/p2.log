@@ -1,9 +1,0 @@
-﻿  PointsObject.cpp
-C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\source\PointsObject.cpp(43,64): warning C4244: 'argument': conversion from 'double' to 'GLsizeiptr', possible loss of data
-C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\source\PointsObject.cpp(108,27): warning C4018: '<=': signed/unsigned mismatch
-C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\source\PointsObject.cpp(214,46): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
-C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\source\PointsObject.cpp(227,49): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
-C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\source\PointsObject.cpp(259,55): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
-C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\source\PointsObject.cpp(269,58): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
-C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\source\PointsObject.cpp(292,46): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
-  p2.vcxproj -> C:\Users\jaidy\source\OpenGLProjects\OpenGLProject2_CurveEditor\build\Debug\p2.exe
